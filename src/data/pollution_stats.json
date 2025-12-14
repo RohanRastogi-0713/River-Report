@@ -1,0 +1,78 @@
+{
+    "pollutionTrends": [
+        {
+            "year": "2018",
+            "ganga": 3.8,
+            "yamuna": 18,
+            "godavari": 2.5
+        },
+        {
+            "year": "2019",
+            "ganga": 3.5,
+            "yamuna": 20,
+            "godavari": 2.6
+        },
+        {
+            "year": "2020",
+            "ganga": 3.0,
+            "yamuna": 16,
+            "godavari": 2.4
+        },
+        {
+            "year": "2021",
+            "ganga": 3.2,
+            "yamuna": 17,
+            "godavari": 2.5
+        },
+        {
+            "year": "2022",
+            "ganga": 2.9,
+            "yamuna": 15,
+            "godavari": 2.3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Domestic Sewage",
+            "value": 75
+        },
+        {
+            "name": "Industrial Effluent",
+            "value": 15
+        },
+        {
+            "name": "Agricultural Runoff",
+            "value": 10
+        }
+    ],
+    "riverLengthComparison": [
+        {
+            "name": "Indus",
+            "length": 3180
+        },
+        {
+            "name": "Brahmaputra",
+            "length": 2900
+        },
+        {
+            "name": "Ganga",
+            "length": 2525
+        },
+        {
+            "name": "Godavari",
+            "length": 1465
+        },
+        {
+            "name": "Krishna",
+            "length": 1400
+        },
+        {
+            "name": "Yamuna",
+            "length": 1376
+        },
+        {
+            "name": "Narmada",
+            "length": 1312
+        }
+    ]
+}

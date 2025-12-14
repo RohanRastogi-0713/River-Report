@@ -1,0 +1,323 @@
+[
+    {
+        "id": "ganga",
+        "name": "Ganga",
+        "origin": "Gangotri Glacier, Uttarakhand",
+        "length": "2,525 km",
+        "basin": "Ganga Basin",
+        "states": [
+            "Uttarakhand",
+            "Uttar Pradesh",
+            "Bihar",
+            "West Bengal"
+        ],
+        "tributaries": [
+            "Yamuna",
+            "Ghaghara",
+            "Gandak",
+            "Kosi",
+            "Son"
+        ],
+        "major_cities": [
+            "Rishikesh",
+            "Haridwar",
+            "Kanpur",
+            "Allahabad",
+            "Varanasi",
+            "Patna",
+            "Kolkata"
+        ],
+        "pollution_status": "Critical",
+        "pollution_level": "High",
+        "water_quality": {
+            "bod": "3.5 - 8.8 mg/l",
+            "ph": "6.5 - 8.5",
+            "do": "5.0 - 7.0 mg/l"
+        },
+        "description": "The Ganga is the most sacred river to Hindus and is also a lifeline to millions of Indians who live along its course. It flows through the Gangetic plain of North India into Bangladesh.",
+        "conservation": "Namami Gange Project is the flagship program to clean and rejuvenate the river.",
+        "coordinates": [
+            25.3176,
+            83.0062
+        ],
+        "category": "Himalayan",
+        "water_usage": "Irrigation (90%), Domestic (5%), Industrial (5%)",
+        "flood_drought": "HISTORY: Creating havoc in Bihar and Bengal annually during monsoons. DROUGHT: Dependent on glacial melt, but lower reaches face scarcity in summer."
+    },
+    {
+        "id": "yamuna",
+        "name": "Yamuna",
+        "origin": "Yamunotri Glacier, Uttarakhand",
+        "length": "1,376 km",
+        "basin": "Ganga Basin",
+        "states": [
+            "Uttarakhand",
+            "Himachal Pradesh",
+            "Uttar Pradesh",
+            "Haryana",
+            "Delhi"
+        ],
+        "tributaries": [
+            "Chambal",
+            "Sindh",
+            "Betwa",
+            "Ken"
+        ],
+        "major_cities": [
+            "Delhi",
+            "Mathura",
+            "Agra",
+            "Etawah"
+        ],
+        "pollution_status": "Severe",
+        "pollution_level": "Critical",
+        "water_quality": {
+            "bod": "15 - 30 mg/l",
+            "ph": "7.0 - 9.0",
+            "do": "Nil in Delhi stretch"
+        },
+        "description": "The Yamuna is the second-largest tributary river of the Ganga and the longest tributary in India. It is critical for the water needs of Delhi and Agra.",
+        "conservation": "Yamuna Action Plan (YAP) has been implemented in phases.",
+        "coordinates": [
+            28.6139,
+            77.2090
+        ],
+        "category": "Himalayan",
+        "water_usage": "Drinking water source for Delhi, Irrigation for Haryana/UP",
+        "flood_drought": "Recent floods in Delhi (2023) broke 45-year records. Summer flows often reduce to a trickle due to upstream barrages."
+    },
+    {
+        "id": "godavari",
+        "name": "Godavari",
+        "origin": "Trimbakeshwar, Maharashtra",
+        "length": "1,465 km",
+        "basin": "Godavari Basin",
+        "states": [
+            "Maharashtra",
+            "Telangana",
+            "Andhra Pradesh",
+            "Chhattisgarh",
+            "Odisha"
+        ],
+        "tributaries": [
+            "Pravara",
+            "Purna",
+            "Manjra",
+            "Pranhita",
+            "Indravati"
+        ],
+        "major_cities": [
+            "Nashik",
+            "Nanded",
+            "Rajahmundry"
+        ],
+        "pollution_status": "Moderate",
+        "pollution_level": "Medium",
+        "water_quality": {
+            "bod": "2.0 - 5.0 mg/l",
+            "ph": "7.0 - 8.2",
+            "do": "6.0 mg/l"
+        },
+        "description": "The Godavari is India's second longest river after the Ganga. Known as the 'Dakshin Ganga' (Ganga of the South).",
+        "conservation": "Conservation efforts focus on Nashik and industrial effluents.",
+        "coordinates": [
+            19.9975,
+            73.7898
+        ],
+        "category": "Peninsular",
+        "water_usage": "Major irrigation source for AP and Telangana (Polavaram Project)",
+        "flood_drought": "Frequent floods in lower Godavari (Polavaram area). Upper reaches face drought in dry years."
+    },
+    {
+        "id": "krishna",
+        "name": "Krishna",
+        "origin": "Mahabaleshwar, Maharashtra",
+        "length": "1,400 km",
+        "basin": "Krishna Basin",
+        "states": [
+            "Maharashtra",
+            "Karnataka",
+            "Telangana",
+            "Andhra Pradesh"
+        ],
+        "tributaries": [
+            "Tungabhadra",
+            "Malaprabha",
+            "Koyna",
+            "Bhima"
+        ],
+        "major_cities": [
+            "Sangli",
+            "Vijayawada"
+        ],
+        "pollution_status": "Moderate",
+        "pollution_level": "Medium",
+        "water_quality": {
+            "bod": "2 - 4 mg/l",
+            "ph": "7.5",
+            "do": "6.5 mg/l"
+        },
+        "description": "One of the longest rivers in central-southern India. A major source of irrigation for Maharashtra, Karnataka, Telangana and Andhra Pradesh.",
+        "conservation": "River management boards oversee water distribution.",
+        "coordinates": [
+            16.5062,
+            80.6480
+        ],
+        "category": "Peninsular",
+        "water_usage": "Heavily dammed for irrigation and hydroelectric power (Srisailam, Nagarjuna Sagar)",
+        "flood_drought": "Subject to intense water disputes between states due to scarcity in drought years."
+    },
+    {
+        "id": "narmada",
+        "name": "Narmada",
+        "origin": "Amarkantak Plateau, Madhya Pradesh",
+        "length": "1,312 km",
+        "basin": "Narmada Basin",
+        "states": [
+            "Madhya Pradesh",
+            "Maharashtra",
+            "Gujarat"
+        ],
+        "tributaries": [
+            "Burhner",
+            "Banjar",
+            "Sher",
+            "Shakkar"
+        ],
+        "major_cities": [
+            "Jabalpur",
+            "Bharuch"
+        ],
+        "pollution_status": "Low-Moderate",
+        "pollution_level": "Low",
+        "water_quality": {
+            "bod": "1 - 3 mg/l",
+            "ph": "7.8",
+            "do": "7.0+ mg/l"
+        },
+        "description": "The largest west-flowing river of the peninsular region. Known as the 'Life Line of Madhya Pradesh and Gujarat'.",
+        "conservation": "Narmada Seva Mission aims to plant trees along banks.",
+        "coordinates": [
+            21.7051,
+            72.9959
+        ],
+        "category": "Peninsular",
+        "water_usage": "Crucial for Gujarat (Sardar Sarovar Dam) irrigation and drinking water.",
+        "flood_drought": "Flash floods common in monsoon. Generally retains flow better than other peninsular rivers due to forest cover."
+    },
+    {
+        "id": "cauvery",
+        "name": "Cauvery (Kaveri)",
+        "origin": "Talakaveri, Karnataka",
+        "length": "800 km",
+        "basin": "Cauvery Basin",
+        "states": [
+            "Karnataka",
+            "Tamil Nadu",
+            "Kerala",
+            "Puducherry"
+        ],
+        "tributaries": [
+            "Harangi",
+            "Hemavati",
+            "Kabini",
+            "Bhavani"
+        ],
+        "major_cities": [
+            "Mysore",
+            "Tiruchirappalli",
+            "Thanjavur"
+        ],
+        "pollution_status": "Moderate",
+        "pollution_level": "Medium",
+        "water_quality": {
+            "bod": "3 - 6 mg/l",
+            "ph": "7.4",
+            "do": "5.5 mg/l"
+        },
+        "description": "A sacred river of southern India, rising on Brahmagiri Hill of the Western Ghats.",
+        "conservation": "Cauvery Calling campaign to revitalize the river by planting trees.",
+        "coordinates": [
+            10.7905,
+            78.7047
+        ],
+        "category": "Peninsular",
+        "water_usage": "The 'Rice Bowl of Tamil Nadu' depends on it. 95% of water is utilized.",
+        "flood_drought": "Subject to intense water sharing disputes. Delta often faces water distress."
+    },
+    {
+        "id": "brahmaputra",
+        "name": "Brahmaputra",
+        "origin": "Chemayungdung Glacier, Tibet",
+        "length": "2,900 km (Total), 916 km (India)",
+        "basin": "Brahmaputra Basin",
+        "states": [
+            "Arunachal Pradesh",
+            "Assam"
+        ],
+        "tributaries": [
+            "Subansiri",
+            "Kameng",
+            "Manas",
+            "Teesta"
+        ],
+        "major_cities": [
+            "Guwahati",
+            "Dibrugarh"
+        ],
+        "pollution_status": "Low",
+        "pollution_level": "Low",
+        "water_quality": {
+            "bod": "< 2 mg/l",
+            "ph": "7.2",
+            "do": "7.5 mg/l"
+        },
+        "description": "A trans-boundary river which flows through China, India and Bangladesh. Known for its massive volume and annual flooding.",
+        "conservation": "Focus on erosion control and flood management.",
+        "coordinates": [
+            26.1445,
+            91.7364
+        ],
+        "category": "Himalayan",
+        "water_usage": "Hydroelectric potential is huge but largely untapped. Navigation is key.",
+        "flood_drought": "Annual severe flooding in Assam is a major disaster issue. Major bank erosion problems."
+    },
+    {
+        "id": "indus",
+        "name": "Indus",
+        "origin": "Tibetan Plateau",
+        "length": "3,180 km (Total), 1,114 km (India)",
+        "basin": "Indus Basin",
+        "states": [
+            "Ladakh",
+            "Punjab",
+            "Himachal Pradesh"
+        ],
+        "tributaries": [
+            "Jhelum",
+            "Chenab",
+            "Ravi",
+            "Beas",
+            "Sutlej"
+        ],
+        "major_cities": [
+            "Leh"
+        ],
+        "pollution_status": "Low (in upper reaches)",
+        "pollution_level": "Low",
+        "water_quality": {
+            "bod": "< 2 mg/l",
+            "ph": "7.5",
+            "do": "8.0 mg/l"
+        },
+        "description": "One of the longest rivers in Asia. The Indus Civilization developed in its basin.",
+        "conservation": "Indus Waters Treaty governs water sharing.",
+        "coordinates": [
+            34.1526,
+            77.5770
+        ],
+        "category": "Himalayan",
+        "water_usage": "Backbone of agriculture in Punjab and Haryana (via Sutlej link).",
+        "flood_drought": "Glacial melt adds variability. Flash floods possible in Ladakh."
+    }
+]

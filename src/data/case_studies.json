@@ -1,0 +1,57 @@
+[
+    {
+        "riverId": "ganga",
+        "title": "Ganga Rejuvenation",
+        "summary": "The Namami Gange mission is a massive integrated conservation program with a budget of ₹20,000 Crore. Key achievements include the setup of new sewage treatment plants (STPs) in Varanasi and Kanpur, reducing raw sewage inflow. However, the river still faces challenges from industrial effluents and micro-plastics.",
+        "challenges": [
+            "High population density along banks",
+            "Industrial waste from tanneries",
+            "Religious offerings and waste"
+        ],
+        "impact": "Improvement in Dissolved Oxygen (DO) levels in certain stretches. Return of Gangetic Dolphins seen in clean stretches."
+    },
+    {
+        "riverId": "yamuna",
+        "title": "Yamuna: The Struggle for Life",
+        "summary": "The Yamuna in Delhi is often reduced to a drain due to the Wazirabad barrage diverting most fresh water. The 22km stretch in Delhi contributes 80% of the river's pollution load despite accounting for only 2% of the length.",
+        "challenges": [
+            "Zero fresh water flow downstream of Wazirabad",
+            "18 major drains dumping untreated sewage",
+            "Eutrophication"
+        ],
+        "impact": "Yamuna Action Plan (YAP) III aims to rehabilitate damaged trunk sewers and modernize STPs. Interceptor Sewer Project (ISP) is ongoing."
+    },
+    {
+        "riverId": "godavari",
+        "title": "Godavari: Industrial & Religious Impact",
+        "summary": "Godavari faces pollution spikes during Kumbh Mela in Nashik. Industrial effluents from Maharashtra also impact water quality. The focus has been on separating religious bathing ghats from sewage lines.",
+        "challenges": [
+            "Kumbh Mela crowd management",
+            "Sugar industry effluents",
+            "Agricultural runoff"
+        ],
+        "impact": "Community-led cleaning drives in Nashik have shown positive engagement. Water quality remains class C/D in city limits."
+    },
+    {
+        "riverId": "narmada",
+        "title": "Narmada: Balancing Dams and Ecology",
+        "summary": "The Narmada is less polluted than the Ganga but faces ecological threats from dams like Sardar Sarovar. The Narmada Seva Mission planted millions of saplings to arrest soil erosion and retain moisture.",
+        "challenges": [
+            "Reduced flow downstream of dams",
+            "Sand mining",
+            "Salinity ingress near estuary"
+        ],
+        "impact": "Massive plantation drives have improved the green cover along the banks."
+    },
+    {
+        "riverId": "cauvery",
+        "title": "Cauvery: A River in Dispute",
+        "summary": "The Cauvery is one of the most exploited rivers, heavily dammed for irrigation. 'Cauvery Calling' is a private initiative aiming to shift farmers to agro-forestry to revitalize the river basin.",
+        "challenges": [
+            "Over-extraction for agriculture",
+            "Drying up of tributaries",
+            "Sand mining"
+        ],
+        "impact": "Growing awareness about agro-forestry among farmers in Karnataka and Tamil Nadu."
+    }
+]

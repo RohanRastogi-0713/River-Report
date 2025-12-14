@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Namami Gange",
+        "year": "2014",
+        "description": "An Integrated Conservation Mission aimed at effective abatement of pollution, conservation and rejuvenation of National River Ganga.",
+        "budget": "₹20,000 Crore",
+        "objectives": [
+            "Pollution Abatement",
+            "River Front Development",
+            "Biodiversity Conservation",
+            "Afforestation"
+        ]
+    },
+    {
+        "name": "National River Conservation Plan (NRCP)",
+        "year": "1995",
+        "description": "A centrally sponsored scheme to reduce pollution loads in major rivers through various interventions like sewage treatment plants.",
+        "budget": "Varies by state",
+        "objectives": [
+            "Interception and diversion of sewage",
+            "Sewage Treatment Plants (STP)",
+            "Low cost sanitation"
+        ]
+    },
+    {
+        "name": "Jal Jeevan Mission",
+        "year": "2019",
+        "description": "Envisioned to provide safe and adequate drinking water through individual household tap connections by 2024 to all households in rural India.",
+        "budget": "₹3.60 Lakh Crore",
+        "objectives": [
+            "Functional Household Tap Connection",
+            "Water quality monitoring",
+            "Sustainable measures for water recharge"
+        ]
+    },
+    {
+        "name": "Yamuna Action Plan (YAP)",
+        "year": "1993",
+        "description": "A bilateral project between GoI and Japan to clean the river Yamuna.",
+        "budget": "Phase I: ₹700 Cr, Phase II: ₹624 Cr",
+        "objectives": [
+            "Sewage treatment",
+            "Public participation",
+            "Community toilets"
+        ]
+    }
+]
