@@ -41,7 +41,6 @@ const About = () => {
             <section style={{ marginTop: '2rem', textAlign: 'center' }}>
                 <p style={{ color: 'var(--color-text-muted)' }}>Designed and Developed by</p>
                 <h3 style={{ color: 'var(--color-primary)', marginTop: '0.25rem' }}>Rohan Rastogi</h3>
-                <p style={{ fontSize: '0.875rem', marginTop: '0.5rem', color: 'var(--color-text-muted)' }}>Powered by eduSCOL</p>
             </section>
         </div>
     );

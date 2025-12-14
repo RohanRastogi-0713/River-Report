@@ -13,7 +13,6 @@ const Layout = () => {
         <div className="container">
           <p>&copy; {new Date().getFullYear()} River Report of India. Academic Project.</p>
           <p style={{ marginTop: '0.5rem', fontWeight: '500' }}>Designed and Developed by Rohan Rastogi</p>
-          <p style={{ fontSize: '0.75rem', marginTop: '0.25rem', color: 'var(--color-primary)' }}>Powered by eduSCOL</p>
         </div>
       </footer>
       <style>{`
